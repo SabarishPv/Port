@@ -1,5 +1,5 @@
 const focusAreas = ['Full-stack web apps', 'REST APIs', 'LLM tool-calling systems', 'FastAPI backends']
-const resumeHref = `${import.meta.env.BASE_URL}resume.pdf`
+const resumeHref = `${import.meta.env.BASE_URL}public/resume.pdf`
 
 export default function Hero() {
   return (
